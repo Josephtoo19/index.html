@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="es"> 
+
+<head> 
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cafeterías del ITSE</title> 
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- ===== NAVBAR ===== -->
+<nav class="navbar">
+  <div class="contenedor">
+    <a href="index.html" class="logo"><img src="img/logo-itse.png" alt="Logo ITSE"><span>Cafeterías</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html" class="activo">Inicio</a></li>
+      <li><a href="#cafeterias">Cafeterías</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+    <button class="menu-toggle"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<!-- ===== HERO ===== -->
+<header class="hero">
+  <div class="contenedor">
+    <div class="hero-contenido">
+      <span class="etiqueta">INSTITUTO TÉCNICO SUPERIOR ESPECIALIZADO</span>
+      <h1>Descubre las cafeterías del ITSE</h1>
+      <p>Conoce nuestras cafeterías, explora los kioscos disponibles y revisa sus productos, todo desde un mismo lugar antes de bajar al comedor.</p>
+      <a href="#cafeterias" class="btn btn-dorado">Explorar cafeterías</a>
+    </div>
+  </div>
+</header>
+
+<!-- ===== FRANJA DE DATOS ===== -->
+<section class="franja-valores" style="padding: 40px 0;">
+  <div class="contenedor grid-valores">
+    <div class="valor">
+      <div class="num">3</div>
+      <p>Cafeterías principales</p>
+    </div>
+    <div class="valor">
+      <div class="num">4</div>
+      <p>Kioscos en Tecnología</p>
+    </div>
+    <div class="valor">
+      <div class="num">60+</div>
+      <p>Productos disponibles</p>
+    </div>
+    <div class="valor">
+      <div class="num">100%</div>
+      <p>Campus ITSE</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== NUESTRAS CAFETERIAS ===== -->
+<section id="cafeterias">
+  <div class="contenedor">
+    <div class="titulo-seccion reveal">
+      <h2>Nuestras cafeterías</h2>
+      <p>Elige una cafetería principal para conocer más sobre ella</p>
+      <div class="linea-dorada"></div>
+    </div>
+
+    <div class="grid-cafeterias">
+
+      <div class="tarjeta-cafeteria reveal">
+        <div class="imagen">
+          <img src="img/hospitalidad.jpg" alt="Hospitalidad y Turismo">
+        </div>
+        <div class="info">
+          <h3>Hospitalidad y Turismo</h3>
+          <p>La cafetería principal del campus. Desayunos, almuerzos y un menú del día que cambia diariamente.</p>
+          <a href="hospitalidad.html" class="btn btn-cafe btn-block">Explorar cafetería</a>
+        </div>
+      </div>
+
+      <div class="tarjeta-cafeteria reveal">
+        <div class="imagen">
+          <img src="img/negocios.jpg" alt="Cafetería de Negocios">
+        </div>
+        <div class="info">
+          <h3>Cafetería de Negocios</h3>
+          <p>Un nuevo espacio dentro del campus. Muy pronto estaremos agregando sus kioscos y productos.</p>
+          <a href="negocios.html" class="btn btn-cafe btn-block">Explorar cafetería</a>
+        </div>
+      </div>
+
+      <div class="tarjeta-cafeteria reveal">
+        <div class="imagen">
+          <img src="img/tecnologia.jpg" alt="Cafetería Tecnología Industrial">
+        </div>
+        <div class="info">
+          <h3>Tecnología Industrial</h3>
+          <p>Cuatro kioscos independientes con snacks, comidas rápidas, bebidas y postres para todos los gustos.</p>
+          <a href="tecnologia.html" class="btn btn-cafe btn-block">Explorar cafetería</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer id="contacto">
+  <div class="contenedor grid-footer">
+    <div>
+      <div class="footer-logo"><img src="img/logo-itse.png" alt="Logo ITSE"><span>Cafeterías</span></div>
+      <p>Proyecto estudiantil desarrollado para la carrera de Desarrollo de Software del Instituto Técnico Superior Especializado.</p>
+      
+    </div>
+    <div>
+      <h4>Navegación</h4>
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="hospitalidad.html">Cafeteria de Hospitalidad y Turismo</a></li>
+        <li><a href="negocios.html">Cafetería de Negocios</a></li>
+        <li><a href="tecnologia.html">Cafeteria de Tecnología Industrial</a></li>
+      </ul>
+    </div>
+  
+    <div>
+      <h4>Contacto</h4>
+      <p>📍 Campus ITSE, Panamá</p>
+      <p>🕒 Lunes a viernes, 7:00 AM - 6:00 PM</p>
+      <p>✉️ cafeterias@itse.edu.pa</p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    © 2026 Cafeterías del ITSE · Proyecto académico · Desarrollo de Software
+  </div>
+</footer>
+
+<button class="btn-arriba">↑</button>
+
+<script src="script.js"></script>
+</body>
+</html>

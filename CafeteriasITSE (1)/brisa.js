@@ -1,0 +1,31 @@
+/* Productos de Brisa Café */
+const productosBrisa = [
+  { id: "br1", nombre: "Ice Latte", precio: 2.25, categoria: "Cafés", imagen: "https://images.unsplash.com/photo-1517701604599-bb29b565090c?w=500&auto=format&fit=crop" },
+  { id: "br2", nombre: "Ice Mocca", precio: 2.5, categoria: "Cafés", imagen: "https://images.unsplash.com/photo-1541167760496-1628856ab772?w=500&auto=format&fit=crop" },
+  { id: "br3", nombre: "Spanish Latte", precio: 2.5, categoria: "Cafés", imagen: "https://images.unsplash.com/photo-1534778101976-62847782c213?w=500&auto=format&fit=crop" },
+  { id: "br4", nombre: "Caramel Macchiato", precio: 2.75, categoria: "Cafés", imagen: "https://images.unsplash.com/photo-1485808191679-5f86510681a2?w=500&auto=format&fit=crop" },
+  { id: "br5", nombre: "Mocca Frappuccino", precio: 3.0, categoria: "Cafés", imagen: "https://images.unsplash.com/photo-1572490122747-3968b75cc699?w=500&auto=format&fit=crop" },
+  { id: "br6", nombre: "Fresa Cream", precio: 2.75, categoria: "Cafés", imagen: "https://starbuckspr.com/wp-content/uploads/2022/12/Strawberries-Cream-Frappuccino-1024x1024.jpg" },
+  { id: "br7", nombre: "Jugo de maracuyá", precio: 1.5, categoria: "Jugos", imagen: "https://images.unsplash.com/photo-1536935338788-846bb9981813?w=500&auto=format&fit=crop" },
+  { id: "br8", nombre: "Jugo de piña", precio: 1.5, categoria: "Jugos", imagen: "https://images.unsplash.com/photo-1550258987-190a2d41a8ba?w=500&auto=format&fit=crop" },
+  { id: "br9", nombre: "Jugo de fresa", precio: 1.5, categoria: "Jugos", imagen: "https://images.unsplash.com/photo-1613478223719-2ab802602423?w=500&auto=format&fit=crop" },
+  { id: "br10", nombre: "Limón con raspadura", precio: 1.5, categoria: "Jugos", imagen: "https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?w=500&auto=format&fit=crop" },
+  { id: "br12", nombre: "Batido de Oreo", precio: 2.25, categoria: "Batidos", imagen: "https://media.velocidadcuchara.com/uploads/2020/04/19085144/BATIDO-OREO-H26-1024x768.png" },
+  { id: "br13", nombre: "Batido de fresa", precio: 2.0, categoria: "Batidos", imagen: "https://images.unsplash.com/photo-1553530666-ba11a7da3888?w=500&auto=format&fit=crop" },
+  { id: "br14", nombre: "Batido de guineo", precio: 2.0, categoria: "Batidos", imagen: "https://www.recetasnestle.com.do/sites/default/files/srh_recipes/ee65a6c440835b54e9f0ce102117e1b2.png" },
+  { id: "br15", nombre: "Batido de piña", precio: 2.0, categoria: "Batidos", imagen: "https://images.unsplash.com/photo-1623065422902-30a2d299bbe4?w=500&auto=format&fit=crop" },
+  { id: "br16", nombre: "Batido de melocotón", precio: 2.1, categoria: "Batidos", imagen: "https://images.unsplash.com/photo-1546173159-315724a31696?w=500&auto=format&fit=crop" },
+  { id: "br17", nombre: "Batido de fresa con banana", precio: 2.25, categoria: "Batidos", imagen: "https://imag.bonviveur.com/batido-de-fresa-y-platano.jpg" },
+  { id: "br18", nombre: "Derretido de queso y jamón", precio: 2.75, categoria: "Emparedados", imagen: "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?w=500&auto=format&fit=crop" },
+  { id: "br19", nombre: "Emparedado de tocino, queso y huevo", precio: 3.0, categoria: "Emparedados", imagen: "https://images.unsplash.com/photo-1550547660-d9450f859349?w=500&auto=format&fit=crop" },
+  { id: "br20", nombre: "Emparedado de huevo y queso", precio: 2.25, categoria: "Emparedados", imagen: "https://images.unsplash.com/photo-1525351484163-7529414344d8?w=500&auto=format&fit=crop" },
+  { id: "br21", nombre: "Quesadilla", precio: 2.25, categoria: "Emparedados", imagen: "https://images.unsplash.com/photo-1618040996337-56904b7850b9?w=500&auto=format&fit=crop" },
+  { id: "br22", nombre: "Shot de espresso extra", precio: 0.5, categoria: "Extras", imagen: "https://images.unsplash.com/photo-1510591509098-f4fdc6d0ff04?w=500&auto=format&fit=crop" },
+  { id: "br23", nombre: "Crema batida", precio: 0.4, categoria: "Extras", imagen: "https://images.unsplash.com/photo-1588195538326-c5b1e9f80a1b?w=500&auto=format&fit=crop" },
+  { id: "br24", nombre: "Toppings", precio: 0.35, categoria: "Extras", imagen: "https://images.unsplash.com/photo-1587314168485-3236d6710814?w=500&auto=format&fit=crop" },
+  { id: "br25", nombre: "Botella de agua", precio: 0.75, categoria: "Agua", imagen: "https://superxtrapanama.vtexassets.com/arquivos/ids/166310/7451009770648.png?v=638012026283900000" },
+  { id: "br26", nombre: "Combo: Café + Emparedado", precio: 4.25, categoria: "Combos", imagen: "https://images.unsplash.com/photo-1509722747041-616f39b57569?w=500&auto=format&fit=crop" },
+  { id: "br27", nombre: "Combo: Café + Derretido", precio: 4.5, categoria: "Combos", imagen: "https://images.unsplash.com/photo-1565299585323-38d6b0865b47?w=500&auto=format&fit=crop" },
+];
+
+inicializarTienda(productosBrisa, "brisa");

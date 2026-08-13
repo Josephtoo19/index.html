@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Coco &amp; Bambú - Cafeterías ITSE</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="contenedor">
+    <a href="index.html" class="logo"><img src="img/logo-itse.png" alt="Logo ITSE"><span>Cafeterías</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="index.html#cafeterias">Cafeterías</a></li>
+      <li><a href="index.html#contacto">Contacto</a></li>
+    </ul>
+    <button class="menu-toggle"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<header class="banner banner-coco">
+  <div class="contenedor">
+    <h1>Coco &amp; Bambú</h1>
+    <p>Nachos, quesadillas, comida china y combos para compartir</p>
+  </div>
+</header>
+
+<section>
+  <div class="contenedor">
+
+    <div class="barra-herramientas reveal">
+      <div class="buscador">
+        🔍 <input type="text" id="buscador" placeholder="Buscar producto en Coco y Bambú...">
+      </div>
+      <div class="filtros" id="filtros"></div>
+      <select class="orden-select" id="ordenSelect">
+        <option value="normal">Ordenar por</option>
+        <option value="menor">Precio: menor a mayor</option>
+        <option value="mayor">Precio: mayor a menor</option>
+      </select>
+    </div>
+
+    <div class="zona-productos" id="zonaProductos"></div>
+  </div>
+</section>
+
+<footer>
+  <div class="contenedor grid-footer">
+    <div>
+      <div class="footer-logo"><img src="img/logo-itse.png" alt="Logo ITSE"><span>Cafeterías</span></div>
+      <p>Proyecto estudiantil desarrollado para la carrera de Desarrollo de Software del ITSE.</p>
+    </div>
+    <div>
+      <h4>Navegación</h4>
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="tecnologia.html">Tecnología Industrial</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Otros kioscos</h4>
+      <ul>
+        <li><a href="pritty.html">Pritty Kiosk</a></li>
+        <li><a href="piquetoso.html">El Piquetoso</a></li>
+        <li><a href="brisa.html">Brisa Café</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Contacto</h4>
+      <p>📍 Campus ITSE, Panamá</p>
+      <p>🕒 7:00 AM - 6:00 PM</p>
+    </div>
+  </div>
+  <div class="footer-bottom">© 2026 Cafeterías del ITSE · Proyecto académico</div>
+</footer>
+
+<!-- Carrito flotante -->
+<button class="btn-carrito-flotante">🛒<span class="contador-carrito">0</span></button>
+<div class="overlay-carrito"></div>
+<aside class="panel-carrito">
+  <div class="encabezado-carrito">
+    <h3>🛒 Tu carrito - Coco &amp; Bambú</h3>
+    <button class="cerrar-carrito">✕</button>
+  </div>
+  <div class="lista-carrito"></div>
+  <div class="pie-carrito" style="display:none;">
+    <div class="fila-total total-final">
+      <span>Total</span>
+      <span class="valor-total">$0.00</span>
+    </div>
+    <div class="acciones-carrito">
+      <button class="btn btn-outline" style="border-color: var(--cafe); color: var(--cafe);" onclick="window.carritoActual.vaciar()">Vaciar carrito</button>
+    </div>
+    <button class="btn btn-dorado btn-block btn-ordenar">Ordenar pedido</button>
+  </div>
+</aside>
+
+<div class="toast"><span></span></div>
+<button class="btn-arriba">↑</button>
+
+<script src="script.js"></script>
+<script src="cocobambu.js"></script>
+</body>
+</html>
